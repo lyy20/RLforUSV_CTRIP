@@ -17,6 +17,7 @@ The main objective is to find the optimal path that an autonomous vehicle (e.g. 
 
 - Least Squares (LS)
 - Particle Filterse (PF)
+- Extended Kalman Filter (EKF)
 
 An example of a trained agent can be seen below.
 
@@ -79,24 +80,3 @@ python see_trained_agent.py <configuration file>
 
 Note: `<configuration file>` without extension
 
-An example of the `<configuration file>` can be found [here](https://github.com/imasmitja/DRL4AUV/blob/main/test_configuration.txt)
-  
-## Additional information
-
-
-This repositori is part of the **Artificial Intelligence methods for Underwater target Tracking (AIforUTracking)** project (ID: 893089) from a Marie Sklodowska-Curie Indvidual Fellowship. More info can be found [here](https://cordis.europa.eu/project/id/893089).
-
-**Acknowledgements** 
-
-Anyone using DRLforUTracking data for a publication or project acknowledges and references this [forthcoming] publication.
-
-
-<img src="https://github.com/imasmitja/DRLforUTracking/blob/main/logos/mscacolor.png" width="235" height="75"/> <img src="https://github.com/imasmitja/DRLforUTracking/blob/main/logos/euflag.png" width="121" height="75"/> <img src="https://github.com/imasmitja/DRLforUTracking/blob/main/logos/logos_poc_aei_2021.jpg" width="393" height="75"/>
-
-<sub><sup>“This project has received funding from the European Union’s Horizon 2020 research and innovation programme under the Marie Skłodowska-Curie grant agreement No 893089.”</sup></sub>
-
-
-**Collaborators**
-
-<img src="https://github.com/imasmitja/DRLforUTracking/blob/main/logos/icm.jpg" width="176" height="70"/> &nbsp; &nbsp; <img src="https://github.com/imasmitja/DRLforUTracking/blob/main/logos/mbari.png" width="193" height="65"/> &nbsp; &nbsp; <img src="https://github.com/imasmitja/DRLforUTracking/blob/main/logos/udg.png" width="101" height="70"/> &nbsp; &nbsp; <img src="https://github.com/imasmitja/DRLforUTracking/blob/main/logos/upc.png" width="119" height="70"/> &nbsp; &nbsp; 
-<img src="https://github.com/imasmitja/DRLforUTracking/blob/main/logos/bsc.png" width="78" height="70"/>
