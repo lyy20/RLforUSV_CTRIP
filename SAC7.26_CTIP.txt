@@ -1,0 +1,164 @@
+[hyperparam]
+
+##################################################################
+# HYPERPARAMETERS
+##################################################################
+#Replay buffer size: int(1e6) 
+BUFFER_SIZE = 1000000
+#Mini batch size: 512  
+BATCH_SIZE = 64
+#Discount factor: 0.95            
+GAMMA = 0.99
+#Soft update of target parameters          
+TAU = 0.01
+#Learning rate of the actor      
+LR_ACTOR = 1e-3
+#Learning rate of the critic     
+LR_CRITIC = 1e-4
+#L2 weight decay: 1e-5     
+WEIGHT_DECAY = 0
+
+#How many steps to take before updating target networks            
+UPDATE_EVERY = 32
+#Number of times we update the networks       
+UPDATE_TIMES = 20
+#Seed for random numbers       
+SEED = 1
+#Number of training episodes
+number_of_episodes = 3000000
+episode_length = 200
+
+#Amplitude of OU noise
+#This slowly decreases to 0
+#Was 2, try 0.5
+noise = 0.5
+noise_reduction = 0.9999
+
+#REWARD FUNCTION THRESHOLDS
+rew_err_th = 0.03
+rew_dis_th = 0.3
+
+#Experienced replay buffer activation
+EXP_REP_BUF = True
+
+#Uniform random steps at the begining as suggested by https://spinningup.openai.com/en/latest/algorithms/ddpg.html
+START_STEPS = 10000
+#START_POLICY = AStar
+START_POLICY = random
+##################################################################
+# PRETRINED NETWORK
+##################################################################
+#Use a previously trained network as weights' imput    
+PRE_TRAINED = False
+PRE_TRAINED_EP = 0.5
+
+
+##################################################################
+# SCENARIO
+##################################################################
+#Scenario used to train the networks
+SCENARIO = tracking7.26
+
+#Number of parallel environments
+parallel_envs = 1
+#Number of agents per environment
+num_agents = 1
+#Number of landmarks (or targets) per environment
+num_landmarks = 1
+#Number of obstacles per environment
+num_obstacles = 5
+#range of obsevation in km
+ob_range = 0.5
+#num of obsevation (obstacles) per agent
+num_ob = 3
+#TARGET PARAMETERS
+landmark_movable = False
+movement = linear
+#movement = levy
+#movement = random
+#movement = escape
+obstacle_movable = True
+obstacle_movement = linear
+#obstacle_movement = levy
+#obstacle_movement = random
+random_vel = True
+#velocities in km/s
+landmark_vel = 0.0003
+max_vel = 0.0003
+
+#Depth of each landmark (in metres). It will be a random depth between 15m and landmark_depth.
+landmark_depth = 0.
+
+#TARGET ESTIMATION METHOD (LS by default if not PF)
+#pre_method = PF
+pre_method = LS
+#pre_method = KM
+#ENVIRONMENT PARAMETERS
+#range dropping (to simulate missing communications between agents and landmarks)
+range_dropping = 0.01
+#maximum range at a distance measurement can be conducted
+max_range = 1.0
+#sea current velocity (0.001 km/s is the velocity of the agent)
+#velocities in km/s
+max_current_vel = 0.0003
+
+##################################################################
+# NETWORK ARCHITECTURE
+##################################################################
+#DNN network
+#DNN = MADDPG
+#DNN = MATD3
+DNN = MASAC
+#DNN = MAACLSAC
+#DNN = MAHRSAC
+#DNN = MAPPO
+
+#SAC parameters
+ALPHA = 0.05
+AUTOMATIC_ENTROPY = False
+
+#Recurrent neural network
+RNN = False
+HISTORY_LENGTH = 5
+
+#PPO 
+ICM = False
+ICM_GAMMA = 0.5
+PPO_method = Clip
+#PPO_method = Penalty
+
+#PPO clip_epsilon
+CLIP_EPISILON = 0.2
+
+# CTIP
+CTIP_active = True
+
+
+#Number of units per layers
+#it was 64 or 128
+DIM_1 = 128 
+#it was 32 or 128
+DIM_2 = 128
+
+##################################################################
+# LOG PARAMETERS
+##################################################################
+#Sliding windows to measure the avarage reward among epochs
+REWARD_WINDOWS = 50000
+#Sliding windows to measure the avarage landmark error among epochs 
+LANDMARK_ERROR_WINDOWS = 10000 
+#Sliding windows to emasure the number of collisions and out of world
+COLLISION_OUTWORLD_WINDOWS = 1000 
+
+#In BSC machines the render doesn't work
+RENDER = False
+
+#If we want to render the progress bar         
+PROGRESS_BAR = True
+
+#Save benchmark data                
+BENCHMARK = True
+
+#How many episodes to save policy and gif
+save_interval = 50000
+##################################################################
