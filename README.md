@@ -1,5 +1,7 @@
-# Deep Reinforcement Learning methods for Underwater target Tracking
-<img src="https://github.com/imasmitja/RLforUTracking/blob/main/logos/RLforUTracking_logo.PNG" width="262" height="202"/>
+# RLforUSV_CTRIP
+<!-- <img src="https://github.com/imasmitja/RLforUTracking/blob/main/logos/RLforUTracking_logo.PNG" width="262" height="202"/> -->
+
+we seamlessly integrate the Intrinsic Curiosity Module (ICM) into the Soft Actor Critic (SAC) framework by merging intrinsic rewards with task-oriented values, transforming ICM from an auxiliary component into an intrinsic self-motivation for agent exploration.
 
 This is a set of tools developed to train an agen (and multiple agents) to find the optimal path to localize and track a target (and multiple targets).
 
